@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="gallery">
+        <div class="image-container">
+            <img src="images/1.png" alt="Image 1">
+            <video class="video" loop muted autoplay playsinline></video>
+        </div>
+        <div class="image-container">
+            <img src="images/2.png" alt="Image 2">
+            <video class="video" loop muted playsinline></video>
+        </div>
+        <div class="image-container">
+            <img src="images/3.png" alt="Image 3">
+            <video class="video" loop muted autoplay playsinline></video>
+        </div>
+    </div>
+    <button id="ingresar-btn">Comenzar</button>
+    <div id="overlay"></div>
+    <div id="text-display"></div>
+    <div id="text-secondary"></div>
+    <audio id="audio1" src="Background/1.mp3" volume="0.4"></audio>
+    <audio id="audio2" src="Background/2.mp3" volume="0.4"></audio>
+    <audio id="audio3" src="Background/3.mp3" volume="0.4"></audio>
+    <audio id="m1" src="audios/m1.mp3"></audio>
+    <audio id="m2" src="audios/m2.mp3"></audio>
+    <script src="script.js"></script>
+</body>
+</html>
